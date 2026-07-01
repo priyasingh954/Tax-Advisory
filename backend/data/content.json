@@ -1,0 +1,81 @@
+{
+  "companyName": "TaxBridge Advisors",
+  "tagline": "Your Trusted Partner for Legal & Tax Advisory Services",
+  "heroTitle": "Expert Legal & Tax Advisory",
+  "heroSubtitle": "Simplifying Compliance, Empowering Growth",
+  "aboutTitle": "Welcome to TaxBridge Advisors",
+  "aboutText": "TaxBridge Advisors positions itself as a strategic partner rather than just a service provider. We aim to become a valued part of our clients' success stories. Our experienced team brings strong cross-industry expertise and provides comprehensive support for company incorporation, business setup, tax planning, litigation support, auditing, GST compliance, income tax filings, ROC filings, and regulatory compliance.",
+  "aboutText2": "As a leading Tax Advisory Firm, we understand that today's fast-paced and compliance-driven business environment requires clear, professional guidance. Whether you are looking for simple tax support or strategic advice, our team helps you navigate complex laws, finances, and governance requirements.",
+  "phone": "++91-9830957967",
+  "email": "ca.atulsingh@outlook.com",
+  "address": "Salt Lake Kolkata west Bengal",
+  "founderName": "Advocate Rajesh Kumar",
+  "founderQualification": "B.Com, LLB, LLM",
+  "founderBio": "Founder and visionary leader with more than 20 years of experience in corporate law, tax disputes, and business registrations. Has won complex cases for clients across many different industries.",
+  "stats": [
+    {
+      "label": "Happy Clients Across Sectors",
+      "value": "500+"
+    },
+    {
+      "label": "Experts Delivering Excellence",
+      "value": "20+"
+    },
+    {
+      "label": "Industries Navigated Successfully",
+      "value": "15+"
+    },
+    {
+      "label": "Years of Experience",
+      "value": "20+"
+    }
+  ],
+  "whyUs": [
+    {
+      "title": "Business Launch Partner",
+      "icon": "🚀"
+    },
+    {
+      "title": "Simplified GST Compliance",
+      "icon": "📊"
+    },
+    {
+      "title": "Defenders Against Tax Challenges",
+      "icon": "🛡️"
+    },
+    {
+      "title": "Corporate Compliance Without Complications",
+      "icon": "✅"
+    },
+    {
+      "title": "Your Partner in Growth",
+      "icon": "📈"
+    },
+    {
+      "title": "Assured Financial Integrity",
+      "icon": "💼"
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Amit Sharma",
+      "text": "TaxBridge Advisors has handled many legal matters for us over the years and has always achieved the outcome we were looking for. Highly recommended."
+    },
+    {
+      "name": "Priya Mehta",
+      "text": "The auditing services are impeccable. Their attention to detail and thoroughness have earned our complete trust."
+    },
+    {
+      "name": "Rohit Gupta, Director",
+      "text": "Their team is dedicated to achieving the best possible outcomes. Strategic advice and legal acumen have been invaluable."
+    }
+  ],
+  "careerText": "Join our team of dedicated professionals. We are always looking for talented individuals who are passionate about delivering excellence in legal and tax advisory services.",
+  "careerOpenings": [],
+  "socialLinks": {
+    "linkedin": "https://linkedin.com",
+    "twitter": "https://twitter.com",
+    "facebook": "https://facebook.com",
+    "instagram": "https://instagram.com"
+  }
+}

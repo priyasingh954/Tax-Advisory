@@ -1,0 +1,131 @@
+.tax-laws-page {
+  min-height: 100vh;
+}
+
+.tax-laws__intro {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.tax-acts__grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-top: 3rem;
+}
+
+.tax-act-card {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem 2.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  text-align: left;
+  border: 1px solid var(--border-color);
+  border-left: 4px solid var(--gold);
+}
+
+.tax-act-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.tax-act-card__icon {
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+}
+
+.tax-act-card__title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.tax-act-card__link {
+  color: var(--gold);
+  text-decoration: none;
+  transition: color 0.2s;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tax-act-card__link:hover {
+  color: var(--gold);
+}
+
+.tax-act-card__link .external-icon {
+  font-size: 1rem;
+  opacity: 0.6;
+  transition: all 0.2s;
+}
+
+.tax-act-card__link:hover .external-icon {
+  opacity: 1;
+  transform: translate(2px, -2px);
+}
+
+.tax-act-card__desc {
+  color: var(--text-secondary);
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.tax-act-card .btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.external-icon {
+  font-size: 1.2rem;
+  transition: transform 0.3s ease;
+}
+
+.tax-act-card:hover .external-icon {
+  transform: translate(3px, -3px);
+}
+
+.tax-laws__info {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+}
+
+.tax-laws__info h3 {
+  font-size: 1.8rem;
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+}
+
+.tax-laws__info p {
+  color: var(--text-secondary);
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .tax-acts__grid {
+    gap: 1rem;
+  }
+
+  .tax-act-card {
+    padding: 1.5rem;
+  }
+
+  .tax-act-card__title {
+    font-size: 1.3rem;
+  }
+
+  .tax-laws__info {
+    padding: 2rem 1rem;
+  }
+
+  .tax-laws__info h3 {
+    font-size: 1.5rem;
+  }
+}
+
+/* Made with Bob */

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "domestic-global-tax",
+    "category": "Domestic & Global Tax",
+    "icon": "🌐",
+    "items": [
+      "Taxation Overview",
+      "Non-Resident Taxation",
+      "Tax Treaty Advisory",
+      "Expatriate Taxation & Advisory",
+      "Filing of Form 15CA-CB",
+      "Residential Status Determination",
+      "Tax Residency Certificate"
+    ]
+  },
+  {
+    "id": "income-tax",
+    "category": "Income Tax Compliances",
+    "icon": "📋",
+    "items": [
+      "Income Tax Compliance",
+      "Corporate Taxation",
+      "Income Tax Return Filing",
+      "E-Proceeding of Income Tax",
+      "Lower Tax Deduction Certificate",
+      "80G and 12AB Registration"
+    ]
+  },
+  {
+    "id": "corporate-compliances",
+    "category": "Corporate Compliances",
+    "icon": "🏢",
+    "items": [
+      "Company Registration",
+      "Company Annual Compliances",
+      "LLP Registration",
+      "LLP Annual Filings",
+      "FC-GPR & RBI Compliances",
+      "Foreign Company Registration in India",
+      "Company Strike Off & LLP Closure"
+    ]
+  },
+  {
+    "id": "gst",
+    "category": "Goods & Service Tax",
+    "icon": "📑",
+    "items": [
+      "GST Overview",
+      "GST Consultancy Services",
+      "GST Audit",
+      "GST Compliance Services",
+      "GST Refunds",
+      "GST Return Filings"
+    ]
+  },
+  {
+    "id": "transfer-pricing",
+    "category": "Transfer Pricing",
+    "icon": "⚖️",
+    "items": [
+      "Transfer Pricing Overview",
+      "TP Audit & Compliance",
+      "TP Study Report"
+    ]
+  },
+  {
+    "id": "audit-assurance",
+    "category": "Audit & Assurance",
+    "icon": "🔍",
+    "items": [
+      "Audit & Assurance Overview",
+      "Tax Audit",
+      "Statutory Audit",
+      "Certification & Attestation Services"
+    ]
+  },
+  {
+    "id": "accounting-payroll",
+    "category": "Accounting and Payroll",
+    "icon": "💰",
+    "items": [
+      "Accounting Services",
+      "Accounts Outsourcing",
+      "Payroll Management"
+    ]
+  },
+  {
+    "id": "litigation",
+    "category": "Litigation Services",
+    "icon": "⚖️",
+    "items": [
+      "Income Tax Litigation Services",
+      "GST Litigation Services",
+      "RoC Litigation Services",
+      "IPR Litigation"
+    ]
+  },
+  {
+    "id": "loan-fund",
+    "category": "Syndication of Loan & Fund Raising",
+    "icon": "🏦",
+    "items": [
+      "Overview Advisory",
+      "Loan Syndication",
+      "Fund Raising Services",
+      "Due Diligence & Compliance",
+      "Post Fund Raising Support"
+    ]
+  },
+  {
+    "id": "miscellaneous",
+    "category": "Miscellaneous",
+    "icon": "📌",
+    "items": [
+      "Partnership Firm Registration",
+      "Trademark Registration",
+      "MSME Registration",
+      "Trust / Society (NGO Registration)",
+      "Niti Aayog Registration"
+    ]
+  }
+]
